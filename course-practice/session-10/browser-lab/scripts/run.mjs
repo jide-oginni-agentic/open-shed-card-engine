@@ -14,7 +14,7 @@ export async function fingerprints() {
   return Object.fromEntries(await Promise.all(sourceFiles.map(async (file) => [file, sha256(await readFile(path.join(root, file)))])));
 }
 export async function runSuite({ label = 'learner', featureText, headed = false } = {}) {
-  if (process.versions.node !== '26.7.0') throw Error('Use the pinned Node 26.7.0 (.nvmrc) before running this lab.');
+  if (process.versions.node !== '22.14.0') throw Error('Use the pinned Node 22.14.0 (.nvmrc) before running this lab.');
   if (!/^[a-z-]+$/.test(label)) throw Error('Use a fixed report label.');
   const stamp = new Date().toISOString().replaceAll(':', '-');
   const dir = path.join(root, 'output/playwright', `${stamp}-${label}-${randomBytes(3).toString('hex')}`);

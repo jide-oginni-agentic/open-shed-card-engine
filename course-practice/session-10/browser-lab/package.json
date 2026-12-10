@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Three Gherkin scenarios against a loopback-only simulated Open Shed Coach fixture.",
-  "engines": { "node": "26.7.0" },
+  "engines": { "node": "22.14.0" },
   "scripts": {
     "test": "node scripts/run.mjs",
     "test:headed": "node scripts/run.mjs --headed"

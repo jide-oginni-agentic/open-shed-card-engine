@@ -14,7 +14,7 @@ All three compare the complete simulated state before and after. A suggestion ne
 
 ## Before class
 
-Use Node **26.7.0**, pinned in `.nvmrc`, and a terminal opened in this folder. This learner copy uses the available runtime requested for the assessment; the original trainer-preparation notes name Node 22.14.0. If you already use nvm:
+Use Node **22.14.0**, pinned in `.nvmrc`, and a terminal opened in this folder. If you already use nvm:
 
 ```sh
 nvm use
@@ -22,7 +22,7 @@ node --version
 npm ci
 ```
 
-The version must print `v26.7.0`. `npm ci` installs the exact dependencies from `package-lock.json`; do not replace it with an unpinned upgrade. Dependency installation can contact the npm registry. There is no model or paid API call.
+The version must print `v22.14.0`. `npm ci` installs the exact dependencies from `package-lock.json`; do not replace it with an unpinned upgrade. Dependency installation can contact the npm registry. There is no model or paid API call.
 
 The trainer should provision the Chromium build matching Playwright **1.62.1** before class. An existing compatible Playwright browser cache is reused. If Chromium is missing, stop and ask the trainer. The deliberate, one-browser setup command is `npx playwright install chromium`; do not use a broad all-browser/system installation as part of the exercise. Browser installation contacts the browser distributor; it is not a test step.
 
